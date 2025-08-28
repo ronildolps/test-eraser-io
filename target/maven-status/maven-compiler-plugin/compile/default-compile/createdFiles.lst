@@ -1,0 +1,9 @@
+com/example/sqs/config/AwsConfig.class
+com/example/sqs/model/MessageEntity.class
+com/example/sqs/service/SqsService.class
+com/example/sqs/SpringbootSqsPostgresApplication.class
+com/example/sqs/service/MessageService.class
+com/example/sqs/repository/MessageRepository.class
+com/example/sqs/App.class
+com/example/sqs/controller/MessageController.class
+com/example/sqs/controller/SqsController.class

@@ -1,0 +1,9 @@
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/App.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/SpringbootSqsPostgresApplication.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/config/AwsConfig.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/controller/MessageController.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/controller/SqsController.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/model/MessageEntity.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/repository/MessageRepository.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/service/MessageService.java
+/Users/zp2413/Documents/test-project-eraser/springboot-sqs-postgres/src/main/java/com/example/sqs/service/SqsService.java
